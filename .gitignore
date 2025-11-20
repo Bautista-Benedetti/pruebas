@@ -1,0 +1,19 @@
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Archivos de checkpoints de Jupyter
+.ipynb_checkpoints/
+
+# Archivos generados en Streamlit
+
+*.xlsx

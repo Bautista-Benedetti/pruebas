@@ -1,0 +1,44 @@
+Parte D – Condiciones de Habitabilidad
+De la base Individuos (mercado laboral) va a usar:
+CODUSU, NRO_HOGAR
+Claves de unión con Hogares: Para poder hacer el merge persona↔hogar.
+ANO4
+Año de relevamiento: Para agrupar/filtrar por año.
+TRIMESTRE
+Trimestre de relevamiento
+REGION o AGLOMERADO
+Para agrupar resultados por región o por aglomerado.
+CH06
+Edad: Para filtrar ≥ 14 años cuando se analice situación laboral.
+ESTADO
+Condición laboral: Ocupado/Desocupado/Inactivo; 
+CAT_OCUP 
+Categoría ocupacional
+NIVEL_ED 
+Nivel educativo 
+CH10, CH11, CH12, CH13, CH14 
+Asistencia/tipo/nivel/finalización: Para derivar un nivel educativo ordinal y marcar “completo”.
+PONDERA
+Factor de expansión muestral (personas): Para porcentajes/tasas representativas en cálculos sobre individuos.
+________________________________________
+De la base Hogares va a usar:
+CODUSU, NRO_HOGAR
+Claves de hogar: Para unir con Individuos y con derivados por hogar.
+ANO4
+Año de relevamiento: Para agrupar/filtrar por año.
+TRIMESTRE
+Trimestre de relevamiento: Para cortes temporales y comparaciones.
+REGION o AGLOMERADO
+Identificación geográfica
+IV1
+Tipo de vivienda
+IV3
+Material de piso: Variable central en D1 (piso × situación laboral de ≥14) y para caracterizar calidad de vivienda.
+IV7
+Agua del hogar
+II8
+Combustible para cocinar
+II7
+Régimen de tenencia/propiedad
+PONDIH
+Factor de expansión muestral (hogares): Para proporciones/porcentajes representativos a nivel de hogar.
